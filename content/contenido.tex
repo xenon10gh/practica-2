@@ -1,0 +1,203 @@
+% Informe técnico (Máximo 20 páginas)
+\section{Introducción}
+
+El presente informe describe el desarrollo de la práctica profesional realizada por el estudiante Nicolás Geronimo Medel Correa en la empresa Blackend SpA, realizada durante el período comprendido entre el 10 de julio y el 30 de septiembre del año 2025.
+
+% =============================================
+\subsection{Identificación y contextualización}
+% =============================================
+\subsubsection{Contexto del lugar de práctica}
+
+La empresa Blackend SpA es una \textit{software factory}, especializada en el desarrollo de soluciones tecnológicas a medida para clientes de diversos rubros, ofreciendo procesos de desarrollo ágiles estandarizados y equipos multidisciplinarios que garantizan calidad y eficiencia en la entrega de proyectos de \textit{software}. 
+
+Su foco principal es el desarrollo de aplicaciones web y móviles con la intención de optimizar y automatizar procesos empresariales, mejorar la experiencia de usuario y generar valor a sus clientes, a traves de procesos guiados que engloban desde la identificación de requirimientos en etapas tempranas (proceso llamado \textit{discovery}), hasta la entrega de soluciones tecnológicas completas, incluyendo mantenimiento y soporte post-implementación del ciclo de desarrollo.
+
+Blackend SpA actualmente cuenta con un equipo de 10 profesionales, incluyendo \textit{developers}, diseñadores, equipo de ventas y finanzas, por lo que se puede considerar una empresa de tamaño pequeño, que ha exhibido un crecimiento acelerado en el mercado tecnológico local durante el último año, con una cartara de clientes y proyectos en constante expansión, que abarca desde startups hasta empresas de mayor tamaño, tales como Falabella, Banco Estado, Copec, entre otros.
+
+\subsubsection{Área y rol desempeñado}
+
+Durante la práctica, el estudiante se desempeñó en el área de proyectos internos, esta área es la encargada de desarrollar soluciones tecnológicas que automatizan y optimizan procesos internos de la empresa, con la intención de mejorar la eficiencia, reducir costos y mejorar la experiencia de los colaboradores de cara a la gestión de proyectos, recursos y procesos internos.
+
+Por otra parte también se desempeñó en el área de proyectos externos, área la cual es el núcleo del negocio de la empresas, responsable de desarrollar soluciones tecnológicas a medida para clientes.
+
+En ambas áreas, el estudiante desempeño el rol de \textit{full stack developer}, creando productos tecnológicos que consideran tanto el desarrollo de interfaces de usuario, diseño responsivo para dispositivos móviles y experiencia de usuario (\textit{front-end}), como gestionar la lógica de negocio, modelos de datos, integración con servicios externos, seguridad, escalabilidad y rendimiento de las aplicaciones (\textit{back-end}), a través de tecnologías como Ruby on Rails, PostgreSQL, Docker, Vue.js, entre otras.
+
+% \begin{itemize}
+%     \item Equipo, unidad o departamento de trabajo.
+%     \item Rol, responsabilidades y alcance de las funciones asignadas.
+% \end{itemize}
+
+\subsubsection{Objetivo, necesidad y alcance de la práctica}
+
+El objetivo de la empresa consistía en que el estudiante adquiriera competencias técnicas y profesionales en el desarrollo de software, primero con proyectos internos para familiarizarse con las tecnologías y procesos de la organización, y posteriormente trabajando en proyectos externos que permitirían aplicar y consolidar sus conocimientos en soluciones de software perrsonalizadas para clientes (Nerea, comunicación personal, 2025).
+
+A partir de esto, la empresa propuso dos proyectos para el desarrollo de la práctica profesional. El primero llamado Clockello, proyecto interno basado en la creación de una aplicación web ERP para la gestión de proyectos internos. El segundo proyecto, consistia en realizar una renovación completa de diseño y funcionalidades del sitio web de la empresa Ferripaldi Plaza Oeste.
+
+% \begin{itemize}
+%     \item Necesidad principal de la empresa asociada al trabajo realizado.
+%     \item Objetivo esperado por la organización al finalizar el período de práctica.
+% \end{itemize}
+
+% \subsubsection{Problema general y antecedentes}
+% \begin{itemize}
+%     \item Definición del problema o desafío principal.
+%     \item Antecedentes técnicos y operativos que explican su origen.
+% \end{itemize}
+
+% =============================================
+\section{Metodología de trabajo}
+% =============================================
+
+\subsection{Enfoque de desarrollo}
+
+La metodología de trabajo utilizada en Blackend SpA se basa netamente en metodologías ágiles, específicamente Scrum, lo que significa que el trabajo se gestiona a través de ciclos iterativos e incrementales llamados \textit{sprints}, con una duración típica de una semana, en donde se muestran los principales avances, se recibe retroalimentación constante por parte de los \textit{stakeholders} involucrados y se definen las actividades a realizar en el siguiente ciclo, permitiendo una adopción flexible a nuevos requerimientos o cambios durante el ciclo de vida del proyecto.
+
+De forma complementaria, cada semana se realizan reuniones los días martes y jueves, llamadas \textit{stand-up meetings}, donde cada miembro del equipo comparte el progreso de sus tareas, los problemas o bloqueos que están enfrentando y las actividades o planes para la semana, permitendo una coordinación y comunicación efectiva entre los miembros del equipo, creando un ambiente de colaboración y apoyo mutuo.
+
+
+% \begin{itemize}
+%     \item Enfoque metodológico utilizado para planificar y ejecutar las actividades.
+%     \item Etapas de trabajo, criterios de seguimiento y control.
+% \end{itemize}
+
+\subsection{Organización del trabajo}
+
+Dentro de cada equipo de proyecto, se asignan roles a cada miembro, como \textit{developers}, diseñadores y \textit{product owners}, cada uno con responsabilidades específicas, donde se fomenta la comunicación constante, el intercambio de ideas y la colaboración para lograr los objetivos del proyecto.
+
+Para la planificación y seguimiento de actividades, se emplean herriamientas de gestión de proyectos como Trello, organizando las tareas en tableros por proyecto, con listas que representan las etapas del proceso de las tareas, tales como, \textit{Backlog}, \textit{Sprint Backlog}, \textit{In Progress}, \textit{In code review}, \textit{Product Owner review}, \textit{Sprint Done} y \textit{Production}, permitiendo una visualización clara de las tareas, su estado, responsables, fechas de entrega y prioridades, facilitando la coordinación y seguimiento del avance del proyecto.
+
+A partir de esto, tal como se menciona anteriormente, se realizan reuniones de finalización de cada \textit{sprint}, donde se presentan los avances realizados, se recibe retroalimentación por parte de los \textit{stakeholders} involucrados y se decide el plan de trabajo para el siguiente ciclo.
+
+% \subsection{Tecnologías generales utilizadas}
+% \begin{itemize}
+%     \item Software, plataformas, lenguajes y herramientas técnicas utilizadas.
+%     \item Criterios de selección según el tipo de problema y contexto de la empresa.
+% \end{itemize}
+
+% =============================================
+\section{Desarrollo de proyectos}
+% =============================================
+
+\subsection{Proyecto 1: Clockello}
+
+\subsubsection{Problema abordado}
+
+El proyecto Clockello surge de la necesidad de la empresa de contar con una herramienta interna que permita gestionar de manera eficiente los proyectos, recursos y procesos internos, sin depender de herramientas externas que no se adaptan completamente a las necesidades específicas de la organización, lo que generaba ineficiencias, falta de integración y dificultades operativas (Nerea, comunicación personal, 2025).
+
+A partir de esto se identificaron restricciones técnicas y funcionales que debían considerarse en el desarrollo del proyecto, tales como la necesidad de una interfaz intuitiva y fácil de usar, la necesidad de contar con una arquitectura escalable para sostener el crecimiento futuro en la cantidad de proyectos y usuarios, la posibilidad de migrar datos desde herramientas externas para facilitar la adopción de la nueva solución, y la compatibilidad con tecnologías y procesos ya utilizados por la empresa.
+
+\subsubsection{Solución propuesta}
+
+Dado el problema identificado, se propuso el desarrollo de una aplicación web ERP personalizada, llamada Clockello, que permitiera gestionar en una sola plataforma los procesos internos de la empresa, integrando las siguientes funcionalidades principales:
+
+\begin{itemize}
+    \item Gestión de proyectos: Permitir la creación de tableros de proyectos, asignación de tareas, seguimiento de avances y colaboración entre los miembros del equipo con clientes en tiempo real.
+    \item Gestión de recursos: Permitir la asignación y seguimiento de recursos internos, es decir, medición de horas trabajadas, disponibilidad de recursos y gestión de cargas de trabajo.
+    \item Integración con herramientas externas: Permitir la migración de datos desde herramientas externas, como Trello y Clockify, para facilitar la transición y adopción rápida de la nueva herramienta.
+    \item Gestión de facturación: Permitir la generación de reportes de horas trabajadas, costos asociados y facturación a clientes, para facilitar la gestión financiera de los proyectos internos.
+    \item Interfaz intuitiva, simple y fácil de usar, con un diseño responsivo para dispositivos móviles, para facilitar su adopción por parte de los \textit{stakeholders} y clientes.
+    \item Arquitectura escalable, para sostener un crecimiento futuro en la cantidad de proyectos y usuarios concurrentes.
+\end{itemize}
+La solución propuesta se diseñó considerando un enfoque incremental, priorizando funcionalidades críticas para una primera versión operativa del sistema.
+
+
+\subsubsection{Tecnologías utilizadas}
+
+Una vez definida la solución propuesta, se discutieron las tecnologías a utilizar para su desarrollo. Primero para la capa del servidor, se decidió utilizar Ruby on Rails, \textit{framework} de desarrollo web del lado del servidor, basado en el patrón Modelo-Vista-Controlador (MVC), que se encarga de la lógica de negocio, acceso a datos y generación de HTML que consumen interfaces construidas con HTML, CSS y JavaScript \textbf{(CODE ACADEMY)}, esto debido al conocimiento previo del equipo en esta tecnología y a que existia una plantilla base de proyectos desarrollados en esta tecnología, lo que facilita el \textit{setup} inicial del proyecto, permitiendo una rápida puesta en marcha y desarrollo de la aplicación. Posteriormente para la capa de visualización, se decidió utilizar Vue.js, un \textit{framework} progresivo de JavaScript para construir interfaces de usuario \textbf{(VUE.JS)}, en conjunto con Tailwind CSS, que es un \textit{framework} CSS basado en utilidades, que facilita el diseño de interfaces de forma rapida, consistente y flexible \textbf{(TAILWIND CSS)}.
+
+Respecto a la base de datos, se decidió utilizar PostgreSQL, un sistema \textit{open-source} de gestión de bases de datos relacionales, que usa y extiende el lenguaje SQL combinado con características adicionales que permiten manejar datos de manera eficiente, segura y escalable \textbf{(POSTGRESQL)}. Esta decisión se basó en la experiencia previa del equipo con esta tecnología, su compatibilidad con Ruby on Rails, su capacidad para manejar grandes volúmenes de datos del proyecto y su estructura de datos relacional, que se adapta bien a las necesidades del proyecto.
+
+Por último, para el despliegue y gestión de la aplicación, se decidió usar un \textit{pipeline} de integración y despliegue continuo (CI/CD) utilizando GitHub Actions, que permite automatizar el proceso de construcción, pruebas y despliegue de la aplicación en un entorno de producción, facilitando la entrega continua de nuevas funcionalidades y mejoras. Además, se decidió \textit{hostear} la aplicación en Heroku, una plataforma basada en contenedores que permite desplegar, gestionar y escalar aplicaciones modernas, que cuenta con una integración nativa con GitHub \textbf{(HEROKU)}, lo que facilita el proceso de despliegue a través del \textit{pipeline} de CI/CD configurado en GitHub Actions.
+
+\subsubsection{Implementación}
+
+El desarrollo del proyecto se planificó en cuatro etapas principales, ejecutadas de forma incremental a lo largo de las primeras seis semanas de práctica.
+
+La primera etapa se baso en la configuración del entorno de desarrollo y producción, incluyendo la configuración de la base de datos y la creación de \textit{seeds} (datos de prueba), lo que permitió establecer una base sólida para el desarrollo posterior del proyecto. Además, se establecieron las bases minimas de la aplicación, incluyendo la creación de modelos, controladores, vistas y rutas para la gestión de usuarios y manejo de sesiones dentro del panel de administración, como se observa en la figura 1.1, junto con sus respectivas pruebas unitarias. Por último, de forma paralela, se comenzó a trabajar en la vista del panel de administración, especificamente en la creación del \textit{dashboard} principal que da la bienvenida a los usuarios y la \textit{sidebar} de navegación lateral, tal como se muestra en las figuras 1.1 y 1.2 respectivamente, que en siguientes etapas se ira completando con las funcionalidades de gestión de proyectos, tareas, reportes, entre otras.
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{content/images/sign-in.png}
+        \caption{Vista de inicio de sesion.}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{content/images/dashboard-init.png}
+        \caption{Vista del panel principal inicial.}
+    \end{subfigure}
+    \caption{Pantallas iniciales desarrolladas para Clockello.}
+    \label{fig:clockello-vistas-iniciales}
+    \fuente{Elaboración propia}
+\end{figure}
+
+\subsubsection{Resultados}
+\begin{itemize}
+    \item Resultados obtenidos y evidencia cuantitativa o cualitativa.
+    \item Aprendizajes técnicos derivados del proyecto.
+\end{itemize}
+
+\subsection{Proyecto 2: Ferripaldi Plaza Oeste}
+
+\subsubsection{Problema abordado}
+\begin{itemize}
+    \item Problema específico identificado en el proyecto Ferripaldi Plaza Oeste.
+    \item Condiciones del entorno y limitaciones relevantes.
+\end{itemize}
+
+\subsubsection{Solución propuesta}
+\begin{itemize}
+    \item Propuesta técnica diseñada para enfrentar el problema.
+    \item Criterios utilizados para priorizar funcionalidades o mejoras.
+\end{itemize}
+
+\subsubsection{Tecnologías utilizadas}
+\begin{itemize}
+    \item Tecnologías seleccionadas para abordar el proyecto Ferripaldi Plaza Oeste.
+    \item Justificación de uso según requerimientos funcionales y técnicos.
+\end{itemize}
+
+\subsubsection{Implementación}
+\begin{itemize}
+    \item Desarrollo e implementación de la solución en contexto real.
+    \item Coordinación con actores internos y externos durante la ejecución.
+\end{itemize}
+
+\subsubsection{Resultados}
+\begin{itemize}
+    \item Resultados obtenidos y métricas de desempeño asociadas.
+    \item Efectos observados en procesos o gestión de la empresa.
+\end{itemize}
+
+% =============================================
+\section{Evaluación y conclusiones}
+% =============================================
+
+\subsection{Análisis de resultados}
+\begin{itemize}
+    \item Análisis comparativo entre resultados esperados y obtenidos.
+    \item Interpretación de métricas e indicadores relevantes.
+\end{itemize}
+
+\subsection{Cumplimiento de objetivos}
+\begin{itemize}
+    \item Nivel de cumplimiento de los objetivos planteados por la empresa.
+    \item Factores que facilitaron o dificultaron su logro.
+\end{itemize}
+
+\subsection{Impacto en la empresa}
+\begin{itemize}
+    \item Impacto técnico, operativo o de productividad generado.
+    \item Valor agregado aportado al equipo o área de trabajo.
+\end{itemize}
+
+\subsection{Limitaciones y mejoras}
+\begin{itemize}
+    \item Limitaciones técnicas, de tiempo o de alcance detectadas.
+    \item Propuestas de mejora y líneas de trabajo futuro.
+\end{itemize}
+
+\section{Conclusiones}
+Esta sección sintetiza los principales hallazgos de la práctica, el cumplimiento de los objetivos y las oportunidades de mejora identificadas.
