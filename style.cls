@@ -250,7 +250,8 @@
 %%%%%%%%%%%%%%%%%%%%%%% CAPTION %%%%%%%%%%%%%%%%%%%%%%%
 \captionsetup[table]{format=plain, font=small, justification=raggedright, skip=1pt, singlelinecheck=false}
 
-\captionsetup[figure]{format=plain, font=small, justification=raggedright, skip=1pt, singlelinecheck=false}
+\captionsetup[figure]{format=plain, font=small, justification=centering, skip=1pt, singlelinecheck=true}
+\captionsetup[subfigure]{justification=centering, singlelinecheck=true}
 
 % https://tex.stackexchange.com/questions/28333/continuous-v-per-chapter-section-numbering-of-figures-tables-and-other-docume
 \setcounter{figure}{0}
